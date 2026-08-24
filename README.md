@@ -15,6 +15,7 @@ Streams live PCAP over USB-CDC, ships with a Wireshark extcap plugin, and hosts 
   - **PCAP binary** (default) — Wireshark-ready stream
   - **Text summary** — human-readable one-liner per frame
 - **On-device dashboard** on `ouispy-pcap` / `packetsniffer` at `192.168.4.1` — live packet table, filter box, pause/resume, snapshot CSV
+- **Session PCAP recorder** — explicit **Record / Pause / Stop / Save** state machine in the dashboard toolbar. Boot state is IDLE; capture only starts when you click RECORD. Download is enabled only after STOP. Ring buffer lives in PSRAM (tiered allocation: tries 6 MB, then 4 MB, then 2 MB; never falls through to DRAM).
 - **Channel control**
   - Locked-channel mode: pick any 1&ndash;14 from the dashboard, AP stays live
   - Hop mode: check exactly which channels to visit (1&ndash;14 individually), dwell time 100&ndash;2000&nbsp;ms

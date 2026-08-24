@@ -128,7 +128,8 @@ void print_banner() {
         "╚██████╔╝╚██████╔╝██║      ███████║██║        ██║           ██║     ╚██████╗██║  ██║██║     \n"
         " ╚═════╝  ╚═════╝ ╚═╝      ╚══════╝╚═╝        ╚═╝           ╚═╝      ╚═════╝╚═╝  ╚═╝╚═╝     \n"
         "OUI-SPY PCAP  fw=%s  built=%s %s\n"
-        "Passive receive only. Nothing is transmitted.\n\n",
+        "Passive receive only. Nothing is transmitted.\n"
+        "Session PCAP boots in IDLE -- click RECORD in the dashboard to capture.\n\n",
         config::FW_VERSION(), __DATE__, __TIME__);
     if (n > 0) serial_out::submit((const uint8_t*)buf, n);
 }
